@@ -1,8 +1,8 @@
 class Blackroija < Formula
   desc "Floating window that lists your Claude Code sessions and what they need"
   homepage "https://github.com/Hypefury/blackroija"
-  url "https://github.com/Hypefury/blackroija/archive/refs/tags/v0.6.3.tar.gz"
-  sha256 "afe90d55c274284550ca57e944f0e7a5ddf196b48dd0f5fb1061d28f20ce121c"
+  url "https://github.com/Hypefury/blackroija/archive/refs/tags/v0.6.4.tar.gz"
+  sha256 "b643c3d2297680be9bbad4b8e541cf35a46525ad95a8f50a85cadebdf016a5d8"
   license "MIT"
 
   depends_on macos: :sonoma
